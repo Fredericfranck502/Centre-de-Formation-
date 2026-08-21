@@ -1,0 +1,234 @@
+/* STYLE GÉNÉRAL de la page*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial;
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.6;
+}
+
+/*style  de la balise HEADER */
+
+header{
+    background:#2292B7;
+    color:white;
+    text-align:center;
+    padding:20px;
+    position: sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    margin-bottom:15px;
+}
+
+/* style de la balise Menu*/
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+nav ul li a{
+    color: red;
+    text-decoration:none;
+    padding:10px 18px;
+    background: lightcyan;
+    border-radius:6px;
+    
+}
+
+nav ul li a:hover{
+    background:orange;
+}
+
+/* style de la balise main*/
+
+main{
+    width:90%;
+    margin:auto;
+    padding:20px;
+    }
+
+/* style de la balise section et tout le balise qui entouré*/
+
+section{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+section h2{
+    color:#0056b3;
+    margin-bottom:15px;
+}
+
+/*Ce sont le flex box*/
+
+.cartes,
+.formations{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.carte{
+    width:280px;
+    background:#fafafa;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    transition:.1s;
+}
+
+.carte:hover{
+    transform:scale(1.05);
+}
+
+.carte img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+/*Cible le balise image*/
+
+img{
+    width:100%;
+    border-radius:10px;
+}
+img:hover{
+    background: blue;
+}
+
+/* cible le tableau et le quelques balise qui entouré*/
+
+table{
+    width:100%;
+    margin-top:15px;
+}
+
+table th,
+table td{
+    border:1px solid #192;
+    padding:10px;
+    text-align:center;
+}
+
+table th{
+    background:#0056b3;
+    color:white;
+}
+
+table tr:nth-child(even){
+    background: lightcyan;
+}
+
+table tr:hover{
+    background:#dbe;
+}
+
+/* Cible le balise forme et le quelques balise qui entouré*/
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+fieldset{
+    margin-bottom:20px;
+    padding:20px;
+    border:2px solid #0056b3;
+}
+
+legend{
+    color:#0056b3;
+    font-weight:bold;
+    text-align:center;
+}
+
+label{
+    margin-top:10px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:10px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    border:2px solid blue;
+    outline:none;
+}
+
+input[type=submit],
+input[type=reset]{
+    width:200px;
+    background:#0056b3;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover{
+    background:green;
+}
+
+/*Position par rapport  à l'écran*/
+
+.hero{
+    position:relative;
+}
+
+.hero h2{
+    position:relative;
+}
+
+.bouton-fixe{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:red;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+}
+
+/*style de la balise footer*/
+
+footer{
+    background:#0056b3;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+nav:active{
+    color: rgb(50%, 50%,0%);
+}
+fieldset input:visited{
+    color: rgb(75%, 75%, 75%);
+}

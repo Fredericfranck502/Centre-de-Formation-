@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidature</title>
+    <link rel="stylesheet" href="projet css.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Centre de Formation Compétences Avenir</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="formation.html">Formations</a></li>
+            <li><a href="calendrier.html">Calendrier</a></li>
+            <li><a href="candidature.html">Candidature</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <h2>Formulaire de Candidature</h2>
+
+ <form action="http://www.google.com" method="get" accept-charset="utf-8">
+
+    <fieldset>
+
+        <legend>Informations personnelles</legend>
+
+        <label>Nom :</label>
+        <input type="text" name="nom" required>
+
+        <label>Prénom :</label>
+        <input type="text" name="prenom" required>
+
+        <label>Email :</label>
+        <input type="email" name="email" required>
+
+        <label>Date de naissance :</label>
+        <input type="date" name="date" required>
+
+        <label>Téléphone :</label>
+        <input type="tel" name="telephone" required>
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>Choix de la formation</legend>
+
+        <label>Formation :</label>
+
+    <select required>
+        <option>HTML & CSS</option>
+        <option>Python</option>
+        <option>Java</option>
+        <option>Réseaux</option>
+        <option>Base de données</option>
+        <option>Bureautique</option>
+     </select>
+
+     <label>Niveau :</label>
+
+     <input type="radio" name="niveau"> Débutant
+     <input type="radio" name="niveau"> Intermédiaire
+     <input type="radio" name="niveau"> Avancé
+
+  </fieldset>
+
+  <fieldset>
+
+    <legend>Compétences</legend>
+
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+    <input type="checkbox"> Python
+    <input type="checkbox"> Java
+    <input type="checkbox"> Réseaux
+    <input type="checkbox"> Base de données
+
+  </fieldset>
+
+  <fieldset>
+
+    <legend>Motivation</legend>
+
+    <label>Pourquoi souhaitez-vous suivre cette formation ?</label>
+
+        <textarea rows="6" cols="50" required placeholder="saisir ici votre motivation"></textarea>
+
+   </fieldset>
+
+   <fieldset>
+
+        <legend>Informations diverses</legend>
+
+        <label>Numéro candidat :</label>
+
+        <input type="text" value="AUTO-2026-001" readonly>
+
+        <label>État du dossier :</label>
+
+        <input type="text" value="En attente" disabled>
+
+   </fieldset>
+
+        <input type="submit" value="Envoyer">
+        <input type="reset" value="Annuler">
+
+   </form>
+
+</main>
+
+<footer>
+
+<p>
+© 2026 Centre de Formation Compétences Avenir
+</p>
+
+</footer>
+
+</body>
+</html>
+</body>
+
+</html>
